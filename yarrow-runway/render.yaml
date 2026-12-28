@@ -1,9 +1,10 @@
-# Render Blueprint: New > Blueprint > pick this repo. Creates the web service, its disk and settings.
+# Render Blueprint: New > Blueprint > pick this repo.
 services:
   - type: web
     name: yarrow-runway
     runtime: docker
-    plan: starter            # a paid instance: required for the persistent disk
+    rootDir: yarrow-runway
+    plan: starter
     healthCheckPath: /api/health
     disk:
       name: yarrow-data
@@ -11,7 +12,7 @@ services:
       sizeGB: 1
     envVars:
       - key: ADMIN_TOKEN
-        generateValue: true  # Render makes a random password; find it under Environment
+        generateValue: true
       - key: TRUST_PROXY
         value: "1"
       - key: DATA_DIR
