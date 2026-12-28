@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yarrow for hiring teams: no more visa surprises at the offer stage</title>
+<meta name="description" content="Yarrow asks every applicant the same plain-language work authorization question, checks it against your sponsorship policy, and flags timing risks early. Join the waitlist.">
+<meta property="og:title" content="Yarrow for hiring teams">
+<meta property="og:description" content="Know where every applicant stands on work authorization before the final interview. Fair, consistent and compliant by design.">
+<meta property="og:image" content="og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#9e2f63">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="./"><span data-mark="30"></span>Yarrow</a>
+  <span class="grow"></span>
+  <a class="btn sm quiet" href="./">Free runway checker</a>
+</header>
+
+<main class="wrap wide">
+  <section class="t-hero">
+    <div>
+      <span class="eyebrow">For recruiters, people teams and founders</span>
+      <h1>No more visa surprises at the offer stage.</h1>
+      <p class="lede">Yarrow plugs into your hiring tool. Every applicant answers the same question in plain words, and you see where they stand against your own sponsorship policy before the final interview.</p>
+      <ul class="bullets">
+        <li><span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>One clear question, not a yes/no checkbox</b><span>Applicants describe their status their way. Yarrow turns it into facts and asks one follow-up only if needed.</span></div></li>
+        <li><span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Your policy, in a sentence</b><span>"Transfers and TN yes, no new lottery H-1Bs." Yarrow sets it up and shows every applicant against it.</span></div></li>
+        <li><span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Timing risks before they cost you</b><span>OPT gaps, the 6-year H-1B limit and renewal dates, with typical cost and time to sponsor.</span></div></li>
+        <li><span class="ic"><svg width="14" height="14" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><div><b>Fair and compliant by design</b><span>Same question for everyone, no citizenship questions, no documents before an offer, and Yarrow never rejects anyone. A full record for your legal team.</span></div></li>
+      </ul>
+    </div>
+
+    <div class="card form" id="formCard">
+      <form id="wl" novalidate>
+        <h2>Join the waitlist</h2>
+        <p class="muted small" id="countLine">Early teams get free setup and help shaping the product.</p>
+        <div class="f"><label for="email">Work email</label><input id="email" name="email" type="email" autocomplete="email" required maxlength="254" placeholder="you@company.com"></div>
+        <div class="two">
+          <div class="f"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" maxlength="80"></div>
+          <div class="f"><label for="company">Company</label><input id="company" name="company" autocomplete="organization" maxlength="120"></div>
+        </div>
+        <div class="f"><label for="role">Your role</label><select id="role" name="role"><option value="">Choose</option><option>Recruiter</option><option>Head of people or HR</option><option>Founder or executive</option><option>Hiring manager</option><option>Immigration attorney</option><option>Other</option></select></div>
+        <div class="two">
+          <div class="f"><label for="size">Company size</label><select id="size" name="size"><option value="">Choose</option><option>1-10</option><option>11-50</option><option>51-200</option><option>201-1000</option><option>1000+</option></select></div>
+          <div class="f"><label for="hires">Hires on visas per year</label><select id="hires" name="hires"><option value="">Choose</option><option>0</option><option>1-5</option><option>6-20</option><option>21+</option></select></div>
+        </div>
+        <div class="f"><label for="ats">Hiring tool you use</label><select id="ats" name="ats"><option value="">Choose</option><option>Ashby</option><option>Greenhouse</option><option>Lever</option><option>Workable</option><option>Rippling</option><option>Workday</option><option>Other</option><option>None</option></select></div>
+        <div class="f"><label for="note">What's your biggest visa headache in hiring? (optional)</label><textarea id="note" name="note" maxlength="500"></textarea></div>
+        <div class="hp" aria-hidden="true"><label for="website">Website</label><input id="website" name="website" tabindex="-1" autocomplete="off"></div>
+        <label class="check"><input type="checkbox" id="consent" name="consent"><span>Email me about Yarrow's launch and early access. I can unsubscribe anytime. <a href="privacy.html">Privacy</a></span></label>
+        <p class="err" id="wlErr" hidden></p>
+        <div class="row-actions"><button class="btn primary block" type="submit" id="wlBtn">Join the waitlist</button></div>
+        <p class="fine">We'll only use this to contact you about Yarrow. No spam, never sold.</p>
+      </form>
+      <div class="done" id="wlDone" hidden></div>
+    </div>
+  </section>
+
+  <section class="preview">
+    <h2 class="sr">What recruiters see</h2>
+    <p class="muted small">What a recruiter sees for an applicant (sample)</p>
+    <div class="card frame">
+      <div class="mock-head"><span class="mock-av">LF</span><div><b>Lucía F.</b><div class="muted small">Senior Backend Engineer, phone screen</div></div><span class="grow"></span><span class="pill" style="color:var(--out);background:var(--out-soft)">Outside your policy</span></div>
+      <p class="verdict" style="font-size:24px">Can start, but staying needs something you don't support.</p>
+      <p class="verdict-sub">Register her in the H-1B lottery: your policy says no. Without it, work authorization ends Feb 14, 2027.</p>
+      <p class="mock-q">"I'm on STEM OPT. My work permit is valid until February 14, 2027."<br><span class="muted small">In her words. On the old yes/no checkbox she answered "No".</span></p>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>Questions</h2>
+    <details><summary>Which hiring tools will Yarrow work with?</summary><p>We're starting with the tools startups use most, beginning with Ashby and Greenhouse. Tell us yours in the form so we prioritize it.</p></details>
+    <details><summary>Is it legal to ask applicants about work authorization?</summary><p>Asking every applicant the same questions about sponsorship needs is common practice. Asking about citizenship, or asking only some people for documents, creates risk. Yarrow is built around the safer approach; your counsel should review your setup.</p></details>
+    <details><summary>Does Yarrow reject candidates?</summary><p>Never. Yarrow shows each applicant next to your policy. Your team makes every decision.</p></details>
+    <details><summary>What does it cost?</summary><p>Early teams get free access while we build together. Pricing will be per hiring team, not per applicant.</p></details>
+  </section>
+</main>
+
+<footer><div class="wrap wide"><span>Yarrow is not legal advice.</span><span><a href="privacy.html">Privacy</a> · <a href="./">Free runway checker</a></span></div></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script type="module" src="teams.js"></script>
+</body>
+</html>
