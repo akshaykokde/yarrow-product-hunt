@@ -1,0 +1,21 @@
+# Free-tier Render Blueprint (no disk). Waitlist goes to Supabase: run supabase/schema.sql first.
+services:
+  - type: web
+    name: yarrow-runway
+    runtime: docker
+    rootDir: yarrow-runway
+    plan: free
+    healthCheckPath: /api/health
+    envVars:
+      - key: SUPABASE_URL
+        sync: false          # Render asks you to paste it
+      - key: SUPABASE_SECRET_KEY
+        sync: false
+      - key: ADMIN_TOKEN
+        generateValue: true
+      - key: TRUST_PROXY
+        value: "1"
+      - key: DATA_DIR
+        value: /tmp/yarrow
+      - key: AI_PROVIDER
+        value: none
