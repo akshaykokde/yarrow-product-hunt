@@ -6,9 +6,9 @@ services:
     plan: free
     healthCheckPath: /api/health
     envVars:
-      - key: https://xwfslmesdsgblquwnhjr.supabase.co/rest/v1/
+      - key: SUPABASE_URL
         sync: false
-      - key: sb_secret_UU0TnSGzD7t4ojR94jnkxA_eruI_S-z
+      - key: SUPABASE_SECRET_KEY
         sync: false
       - key: ADMIN_TOKEN
         generateValue: true
