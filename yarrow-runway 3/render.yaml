@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: yarrow-runway
+    name: yarrow-runway 3
     runtime: docker
     plan: free
     healthCheckPath: /api/health
