@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Admin · Yarrow</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main class="wrap legal-page">
+  <h1>Download waitlist</h1>
+  <p>Paste your ADMIN_TOKEN (Render: your service, then Environment). It stays in this browser tab only.</p>
+  <form class="card form" id="f">
+    <div class="f"><label for="tok">Admin token</label><input id="tok" type="password" autocomplete="off" required></div>
+    <p class="err" id="err" hidden></p>
+    <div class="row-actions"><button class="btn primary" type="submit">Download waitlist.csv</button></div>
+    <p class="fine" id="count"></p>
+  </form>
+</main>
+<script type="module" src="admin.js"></script>
+</body>
+</html>
