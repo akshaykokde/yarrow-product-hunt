@@ -8,7 +8,7 @@ services:
     envVars:
       - key: https://xwfslmesdsgblquwnhjr.supabase.co/rest/v1/
         sync: false
-      - key: https://xwfslmesdsgblquwnhjr.supabase.co/rest/v1/
+      - key: sb_secret_UU0TnSGzD7t4ojR94jnkxA_eruI_S-z
         sync: false
       - key: ADMIN_TOKEN
         generateValue: true
